@@ -1,6 +1,9 @@
 {
   "domain": "drobo_insights",
   "name": "Drobo Insights",
+  "categories": [
+    "computers_network.nas_servers"
+  ],
   "codeowners": [
     "@racf1968"
   ],
