@@ -1,0 +1,47 @@
+name: Hardware compatibility report
+description: Report real-device results for a Drobo model or firmware
+title: "[Compatibility]: "
+labels: []
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Drobo model
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version (full build)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Home Assistant and Drobo Insights versions
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Observations
+      description: Include setup outcome, bay mapping, cache slot, capacities, health and any discrepancies with Drobo Dashboard. Distinguish verified from untested behaviors.
+    validations:
+      required: true
+  - type: textarea
+    id: lifecycle
+    attributes:
+      label: Lifecycle observations (if tested)
+      description: Polling, safe network disconnect/reconnect, reload and restart. Do not remove drives or interrupt power for testing.
+  - type: textarea
+    id: sample
+    attributes:
+      label: Optional anonymized XML fixture
+      description: Remove serials, hostnames, IP/MAC addresses, share names, usernames and identifying or secret data. Use consistent synthetic identifiers. Preserve structure and status/capacity fields for test assertions.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I have removed identifying data and secrets from all provided samples and logs.
+          required: true

@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"Conectar ao Drobo","description":"Telemetria NASD somente para leitura. Não requer usuário ou senha.","data":{"host":"Nome DNS ou endereço IP","port":"Porta NASD"}}},"error":{"cannot_connect":"Não foi possível obter um relatório válido do Drobo."},"abort":{"already_configured":"Este Drobo já está configurado."}}}

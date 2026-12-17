@@ -1,0 +1,14 @@
+{
+  "domain": "drobo_insights",
+  "name": "Drobo Insights",
+  "codeowners": [
+    "@racf1968"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/racf1968/ha-drobo-insights",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/racf1968/ha-drobo-insights/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

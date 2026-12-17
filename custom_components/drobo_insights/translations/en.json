@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"Connect to your Drobo","description":"Read-only NASD telemetry. No account or password required.","data":{"host":"Host or IP address","port":"NASD port"}}},"error":{"cannot_connect":"Could not read a valid Drobo status response."},"abort":{"already_configured":"This Drobo is already configured."}}}
