@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1
+
+- Updated installation instructions for Home Assistant Marketplace.
+- Added direct Marketplace installation badge.
+- Updated publication and testing documentation.
+- Recorded successful CI validation and HA integration tests.
+- No changes to runtime behavior, entities or NASD protocol.
+
 ## 0.1.0
 
 - Initial read-only NASD integration for Home Assistant.

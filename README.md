@@ -1,5 +1,7 @@
 # Drobo Insights
 
+[![Open in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=racf1968&repository=ha-drobo-insights&category=integration)
+
 ![Drobo Insights icon](custom_components/drobo_insights/brand/icon.png)
 
 An unofficial, local, read-only Home Assistant integration for Drobo NAS devices using NASD. No cloud service, Drobo Dashboard, intermediary server, or account required.
@@ -10,19 +12,24 @@ Initial release tested on a Drobo 5N running firmware 4.3.1-8.126.117497 and Hom
 
 ## Installation
 
-### HACS (custom repository)
+### Home Assistant Marketplace
 
-1. Open HACS, select **Custom repositories** from the menu.
-2. Enter this repository's GitHub URL and choose the **Integration** category.
-3. Download Drobo Insights and restart Home Assistant.
-4. Open **Settings → Devices & services → Add integration → Drobo Insights**.
-5. Enter the Drobo's local hostname or IP address and TCP port (default: 5000).
+Home Assistant 2026.11 introduced the built-in Marketplace,
+formerly known as HACS.
+
+1. Open **Settings > Marketplace**.
+2. Select **Add from link**.
+3. Enter `https://github.com/racf1968/ha-drobo-insights`.
+4. Select **Integration** if prompted and install Drobo Insights.
+5. Restart Home Assistant if requested.
+6. Open **Settings > Devices & services > Add integration > Drobo Insights**.
+7. Enter your Drobo hostname or IP address and TCP port (default: 5000).
 
 ### Manual
 
 Copy the `custom_components/drobo_insights` directory to the Home Assistant configuration directory under `custom_components`. Restart Home Assistant and add the integration as above.
 
-Existing manual installations can be managed by HACS once installed from the same domain. Back up the configuration before changing installation method. Do not delete the configuration entry merely to switch installation methods.
+Existing manual installations can be managed by the Marketplace once installed from the same domain. Back up the configuration before changing installation method. Do not delete the configuration entry merely to switch installation methods.
 
 ## Entities
 

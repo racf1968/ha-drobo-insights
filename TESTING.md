@@ -34,6 +34,6 @@ For changes in protocol interpretation, include anonymized fixtures and regressi
 - [ ] Confirm config entry lifecycle and entity IDs remain stable.
 - [ ] Hardware smoke test on a previously validated model.
 - [ ] Release notes describe known issues and limitations.
-- [ ] Install or upgrade through HACS and verify rendering and recovery.
+- [ ] Install or upgrade through the Marketplace and verify rendering and recovery.
 
-Current baseline: thirteen protocol tests passed before publication; real 5N setup and 15 entity states verified. The new HA runtime suite is pending its first CI execution.
+Current baseline: thirteen protocol tests passed before publication; real 5N setup and 15 entity states verified. The HA runtime suite, protocol tests, HACS validation and Hassfest passed in GitHub Actions.
